@@ -1,7 +1,5 @@
-![](https://github.com/pixijs/pixi.js/wiki/images/pixijs-logo-cropped.png)
+<img src="https://pixijs.download/pixijs-banner-v5.png" />
 
-[首页]()
-
-[前言]()
-
-[开始]()
+[首页]()  
+[前言]()   
+[开始]()  
