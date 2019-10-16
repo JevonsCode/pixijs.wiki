@@ -3,4 +3,6 @@
 
 ## 原理
 
+todo
+
 参考：[Pixi 官方 Wiki](https://github.com/pixijs/pixi.js/wiki/Getting-Started)
